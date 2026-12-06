@@ -1,10 +1,8 @@
 - 👋 Hi, I’m @NeerajYadavX
 - 👀 I’m interested in CODING
-- 🌱 I’m currently learning PYTHON
-- 💞️ I’m looking to collaborate with beginner Python coder
+- 🌱 I’m currently learning
+- 💞️ I’m looking to collaborate
 - 📫 You can reach me by email--> ny726981@gmail.com
-- 😄 Pronouns: Ye kya bakchodi h
-- ⚡ Fun fact: print("hello world") 
 
 <!---
 NeerajYadavX/NeerajYadavX is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
